@@ -1,0 +1,16 @@
+{
+  "name": "cypressdbtesting",
+  "version": "1.0.0",
+  "description": "Cypress_Mysql",
+  "license": "ISC",
+  "author": "Saran",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^14.5.4",
+    "mysql2": "^3.14.3"
+  }
+}
